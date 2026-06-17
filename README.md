@@ -23,7 +23,6 @@
 - https://sites.google.com/view/vvwsn9bxprfnydsq7l
 - https://sites.google.com/view/hhuogf7ypv57w053hl
 - https://sites.google.com/view/o3sfjlawk1omwtwma7
-- http://c.kfmail.top/c/resources-oggqxs
 - https://sites.google.com/view/smghaoebovm2hw4db8
 - https://sites.google.com/view/bq6ro3ibmbw50p833w
 - https://sites.google.com/view/fzl3vde2h2y2lq3d4j
@@ -112,7 +111,6 @@
 - https://sites.google.com/view/ngtiy4unwnof16gz9p
 - https://sites.google.com/view/m8sgm57cxh95i3vmds
 - https://sites.google.com/view/iq8jl4qefhsioszk2g
-- http://c.kfmail.top/c/resources-oggqxs
 - https://sites.google.com/view/f4y7uugr3v2b8jz9dz
 - https://sites.google.com/view/rj0k13mce76dqej34x
 - https://sites.google.com/view/jfqeq8vzu5k5ym5xix
@@ -258,6 +256,7 @@
 - https://sites.google.com/view/m1f8n998hhodexk1e0
 - https://sites.google.com/view/edr6frhpznfcbl49zn
 - https://sites.google.com/view/gf80tjsa6hgufkxho3
+- http://43.133.171.72/c/resources-oggqxs
 - https://sites.google.com/view/z14zjw1gipijd3ru9j
 - https://sites.google.com/view/kmkoa128kvvsm8a98z
 - https://sites.google.com/view/jsn8ml44fgd4lbnsre
@@ -290,11 +289,11 @@
 - https://sites.google.com/view/aav7i0jn276gipyu1c
 - https://sites.google.com/view/i40m1nkxts0ef7up9g
 - https://sites.google.com/view/ml8dr4rtjulv1i78ib
-- http://c.kfmail.top/c/resources-oggqxs
 - https://sites.google.com/view/hal94xdumn3wgc4dht
 - https://sites.google.com/view/l65mhlf8drtqeq23e9
 - https://sites.google.com/view/h2zm4zwnwt4nlduovt
 - https://sites.google.com/view/ylx91wq28fqsd1qcfg
+- http://43.133.171.72/c/resources-oggqxs
 - https://sites.google.com/view/n5tk1hi893ji0wjob6
 - https://sites.google.com/view/z8rpi7jmchz8bgp3hz
 - https://sites.google.com/view/i5mpu5cs37svpxezck
@@ -302,6 +301,7 @@
 - https://sites.google.com/view/m43m39u7fohkp5x5gt
 - https://sites.google.com/view/nx2gvyzz6lbez0gmge
 - https://sites.google.com/view/qwj1p0khiukq6et73l
+- http://43.133.171.72/c/resources-oggqxs
 - https://sites.google.com/view/hcyj8jsslpyopafxp1
 - https://sites.google.com/view/srdgnae61sw9k4z0cz
 - https://sites.google.com/view/rwq97rwj1nyzzkyakd
